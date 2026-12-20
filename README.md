@@ -108,13 +108,14 @@ public/
 - 广告/CTA 可以作为实验，但不影响页面可用性；
 - 统计优先走现有 `stats.dtribe.cn`。
 
-## Cloudflare Pages 自动构建
+## Cloudflare Workers Builds 自动构建
 
-Cloudflare Pages 通过 GitHub 集成自动构建，不使用 GitHub Actions：
+Cloudflare 项目实际为 Worker `resources` + Workers Builds（不是旧 Pages 项目）；GitHub 集成自动构建，不使用 GitHub Actions：
 
 - Production branch：`main`
 - Build command：`npm run build`
-- Build output directory：`dist`
+- Deploy command：`npx wrangler deploy`
+- 静态资源配置：`wrangler.jsonc` → `assets.directory = ./dist`
 - Root directory：`/`
 - Node 版本：在 Pages 环境变量中设置 `NODE_VERSION=22`
 - `public/.assetsignore`：已提供，供 Cloudflare 静态资源构建使用；Astro 会把它复制到 `dist/.assetsignore`
