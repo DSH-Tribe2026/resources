@@ -30,7 +30,7 @@
 ## Step 4 · 部署
 
 - [ ] 在 Cloudflare Pages 建项目并绑定 `resources.dtribe.cn`；
-- [x] 配 GitHub Actions workflow（构建 + 部署；链接检查待加）；
+- [x] 使用 Cloudflare Pages Git 集成自动构建（无 GitHub Actions）；
 - [ ] 跑通一次预览部署与生产部署；
 - [ ] 确认公开站点可访问、源仓库权限正确。
 
