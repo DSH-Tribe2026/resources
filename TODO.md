@@ -31,7 +31,7 @@
 
 - [ ] 在 Cloudflare Pages 建项目并绑定 `resources.dtribe.cn`；
 - [x] 使用 Cloudflare Pages Git 集成自动构建（无 GitHub Actions）；
-- [ ] 跑通一次预览部署与生产部署；
+- [ ] 跑通一次预览部署与生产部署（已补 `public/.assetsignore`，待 Pages 设置确认 output=`dist`）；
 - [ ] 确认公开站点可访问、源仓库权限正确。
 
 ## Step 5 · 更新流程

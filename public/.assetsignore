@@ -1,0 +1,4 @@
+# Cloudflare static assets ignore file
+# Keep Worker/Pages metadata out of public assets.
+_worker.js
+_routes.json

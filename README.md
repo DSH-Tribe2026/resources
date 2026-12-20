@@ -117,6 +117,7 @@ Cloudflare Pages 通过 GitHub 集成自动构建，不使用 GitHub Actions：
 - Build output directory：`dist`
 - Root directory：`/`
 - Node 版本：在 Pages 环境变量中设置 `NODE_VERSION=22`
+- `public/.assetsignore`：已提供，供 Cloudflare 静态资源构建使用；Astro 会把它复制到 `dist/.assetsignore`
 - 自定义域名：`https://resources.dtribe.cn`
 - 默认子域：`https://resources.dtar-5about.workers.dev`
 
