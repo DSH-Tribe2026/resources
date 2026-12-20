@@ -10,6 +10,4 @@ tags: [image, batch, browser]
 summary: 批量图片处理工具，支持工具链串联与本地 AI。
 ---
 
-BulkPicTools 提供批量图片处理、工具链组合与本地 AI 能力，结果在浏览器端处理。
-
-公开内容不包含账号或内部使用记录。
+BulkPicTools 提供批量图片处理、工具链组合与本地 AI 能力，支持在浏览器端处理图片。

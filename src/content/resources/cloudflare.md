@@ -10,6 +10,4 @@ tags: [dns, workers, pages, email]
 summary: 边缘云平台，提供 DNS、CDN、Workers、Pages、Workers Builds、对象存储与邮件路由等能力。
 ---
 
-Cloudflare 提供 DNS、CDN、Workers、Pages、Workers Builds、R2 对象存储、KV、Email Routing 等边缘云服务。
-
-公开内容不包含账号、Token、密钥或内部配置。
+Cloudflare 是边缘云平台，提供 DNS、CDN、Workers、Pages、Workers Builds、R2 对象存储、KV、Email Routing 与 API 等能力。
