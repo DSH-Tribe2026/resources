@@ -10,7 +10,7 @@ const resources = defineCollection({
     website: z.string().url(),
     docs: z.string().url().optional(),
     apis: z.array(z.string()).default([]),
-    last_verified: z.string(),
+    last_verified: z.coerce.string(),
     tags: z.array(z.string()).default([]),
     summary: z.string().default(''),
   }),

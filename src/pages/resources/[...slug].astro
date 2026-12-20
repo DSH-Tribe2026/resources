@@ -1,0 +1,31 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, render } from 'astro:content';
+export async function getStaticPaths() {
+  const resources = await getCollection('resources');
+  return resources.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const labels = {
+  'repo-webide': '仓库 & WebIDE', llm: '大模型', tools: '工具与小模型',
+  infra: '服务器 / 容器 / 数据库', network: '组网', hosting: '托管',
+};
+---
+<Base title={`${entry.data.name} · Dtribe Resources`} description={entry.data.summary}>
+  <a href="/" class="text-sm">← 返回资源列表</a>
+  <article class="mt-6 max-w-3xl">
+    <div class="text-xs font-semibold uppercase tracking-wide text-[#6b6459]">{labels[entry.data.category]} · {entry.data.status}</div>
+    <h1 class="mt-2 text-4xl font-bold">{entry.data.name}</h1>
+    <p class="mt-3 text-[#6b6459]">{entry.data.summary}</p>
+    <div class="mt-6 flex flex-wrap gap-3 text-sm">
+      <a href={entry.data.website} target="_blank" rel="noopener">官网 ↗</a>
+      {entry.data.docs && <a href={entry.data.docs} target="_blank" rel="noopener">文档 ↗</a>}
+      {entry.data.apis.length > 0 && <span class="text-[#6b6459]">API：{entry.data.apis.join('、')}</span>}
+    </div>
+    <div class="mt-8 space-y-4 text-[15px] leading-7">
+      <Content />
+    </div>
+    <p class="mt-10 text-xs text-[#6b6459]">最后核对：{entry.data.last_verified}</p>
+  </article>
+</Base>
