@@ -10,4 +10,6 @@ tags: [image, batch, browser]
 summary: 批量图片处理工具，支持工具链串联与本地 AI。
 ---
 
-结果页客户端处理，右下角 “Use Google AI search?” 卡片是 localStorage 驱动的用户教育 CTA，不是 Google API 集成。
+BulkPicTools 提供批量图片处理、工具链组合与本地 AI 能力，结果在浏览器端处理。
+
+公开内容不包含账号或内部使用记录。

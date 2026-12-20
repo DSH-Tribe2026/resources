@@ -6,7 +6,9 @@ website: https://nuwax.com
 apis: []
 last_verified: 2026-12-20
 tags: [nuwax, abandoned, research]
-summary: 调研后放弃的 AI 工具平台。
+summary: AI 工具 / Agent 平台，已停止使用并保留记录。
 ---
 
-计划用途：AI 工具/Agent 相关能力的低成本试验；放弃理由：成本/定位不匹配；详细记录见内部 wiki 任务 `Te-02-001`。
+Nuwax 是 AI 工具 / Agent 平台；本项目已停止使用，保留该条目用于记录功能与放弃原因。
+
+公开内容不包含内部任务编号或账号信息。

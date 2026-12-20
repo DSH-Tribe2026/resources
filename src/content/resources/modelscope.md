@@ -7,7 +7,9 @@ docs: https://modelscope.cn/docs
 apis: [ModelScope Studio, Notebook/WebIDE, GPU instances]
 last_verified: 2026-12-20
 tags: [cpu, gpu, studio, modelscope]
-summary: 免费 CPU/GPU 算力与创空间，用于 Remotion、审计和 AI 工具部署。
+summary: 提供免费 CPU/GPU 算力、WebIDE 与创空间，可运行模型、部署 AI 应用。
 ---
 
-CPU 交互式 WebIDE 用于静态审计/渲染；GPU 为 AMD MI300X（23 核 / 200GiB，ROCm `gfx942`）；创空间用于部署 AI 论道馆、生肖查询器等。
+ModelScope / 魔搭提供 CPU 交互式环境、GPU 实例与创空间，可用于模型运行、数据处理和 AI 应用部署。
+
+公开内容不包含 Token、实例信息或内部任务记录。

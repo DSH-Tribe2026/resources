@@ -6,7 +6,9 @@ website: https://www.douyin.com
 apis: []
 last_verified: 2026-12-20
 tags: [douyin, cli, abandoned]
-summary: 抖音 CLI 调研，暂缓/放弃。
+summary: 视频内容平台相关的命令行工具调研，已暂缓。
 ---
 
-计划用途：内容发布/素材处理自动化调研；当前状态：暂缓，未进入生产使用；详细记录见内部 wiki 任务 `Te-04-001`。
+抖音 CLI 是围绕视频内容平台的命令行工具调研；本项目已暂缓，保留该条目用于记录功能与结论。
+
+公开内容不包含内部任务编号或账号信息。

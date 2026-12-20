@@ -7,7 +7,9 @@ docs: https://docs.cnb.cool
 apis: [Git HTTPS, OpenAPI]
 last_verified: 2026-12-20
 tags: [repo, git, ci, cloud]
-summary: Dtribe 组织的代码仓库与任务协作平台。
+summary: 代码托管与协作平台，提供 Git 仓库、Issue/PR、CI 与云端开发能力。
 ---
 
-CNB 承载 `yuleague/Dtribe` 组织下的 `remotion`、`kb`、`pub`、`train`、`Dtar` 等仓库，用于代码/文档协作与离线包分发。
+CNB 可用于 Git 仓库托管、协作开发、持续集成与云端开发环境。
+
+公开内容不包含账号、Token、私钥或内部仓库信息。
