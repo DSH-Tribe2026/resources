@@ -9,7 +9,7 @@
 - [x] 使用 GitHub 作为主仓库；
 - [x] 确定技术栈：Astro + Tailwind；
 - [x] 重建 README（定位/技术栈/内容模型/更新策略/技术树/CTA）；
-- [ ] 初始化 Astro 工程与 Tailwind；
+- [x] 初始化 Astro 工程与 Tailwind（基础页面/`.env.example`/部署 workflow 已建）；
 - [ ] 建立 `src/content/resources/` 内容集合与 frontmatter schema；
 - [ ] 添加基础布局、首页卡片、分类页、详情页、放弃区。
 
@@ -30,7 +30,7 @@
 ## Step 4 · 部署
 
 - [ ] 在 Cloudflare Pages 建项目并绑定 `resources.dtribe.cn`；
-- [ ] 配 GitHub Actions（构建 + 部署 + 链接检查）；
+- [x] 配 GitHub Actions workflow（构建 + 部署；链接检查待加）；
 - [ ] 跑通一次预览部署与生产部署；
 - [ ] 确认公开站点可访问、源仓库权限正确。
 

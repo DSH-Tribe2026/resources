@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f6f4ee;
+  --ink: #191713;
+  --muted: #6b6459;
+  --line: #d9d1c2;
+  --accent: #8a5a2b;
+}
+html { background: var(--paper); color: var(--ink); }
+body { margin: 0; font-family: Georgia, "Songti SC", "Noto Serif SC", "Microsoft YaHei", sans-serif; }
+a { color: var(--accent); }

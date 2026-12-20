@@ -1,0 +1,31 @@
+---
+const { title = 'Dtribe Resources', description = '第三方平台/资源导航站：只收录我们使用与测试过的资源。' } = Astro.props;
+import '../styles/global.css';
+---
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+  </head>
+  <body>
+    <header class="border-b border-[#d9d1c2]">
+      <div class="mx-auto flex max-w-5xl items-center justify-between px-5 py-5">
+        <a href="/" class="text-lg font-semibold tracking-tight text-[#191713] no-underline">Dtribe Resources</a>
+        <nav class="flex gap-4 text-sm">
+          <a href="/">资源</a>
+          <a href="/tech-tree/">技术树</a>
+          <a href="/abandoned/">已放弃</a>
+        </nav>
+      </div>
+    </header>
+    <main class="mx-auto max-w-5xl px-5 py-10">
+      <slot />
+    </main>
+    <footer class="mt-16 border-t border-[#d9d1c2] px-5 py-6 text-center text-xs text-[#6b6459]">
+      © 2026 Dtribe · resources.dtribe.cn
+    </footer>
+  </body>
+</html>

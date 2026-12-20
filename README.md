@@ -108,6 +108,24 @@ public/
 - 广告/CTA 可以作为实验，但不影响页面可用性；
 - 统计优先走现有 `stats.dtribe.cn`。
 
+## GitHub Actions / Cloudflare Pages
+
+GitHub Actions 需要的 Secrets：
+
+| Secret | 用途 | 备注 |
+|---|---|---|
+| `CLOUDFLARE_API_TOKEN` | Cloudflare API 部署 | 至少 Cloudflare Pages: Edit 权限 |
+| `CLOUDFLARE_ACCOUNT_ID` | Cloudflare 账号 ID | 与目标 Pages 项目同账号 |
+| `CLOUDFLARE_PROJECT_NAME` | Cloudflare Pages 项目名 | 填实际项目名（例如 `resources`） |
+
+变量名已对齐 `.env.example`；真实值只放本地 `.env.resources` / GitHub Secrets，不提交到仓库。
+
+- 工作流：`.github/workflows/deploy.yml`
+- 构建命令：`npm run build`
+- 输出目录：`dist`
+- 域名：`https://resources.dtribe.cn`
+- Cloudflare 临时子域：`https://resources.dtar-5about.workers.dev`
+
 ## 待办
 
 见 [`TODO.md`](TODO.md)：先建 Astro 工程与内容模型，再做样板资源、技术树、部署与更新流程。
