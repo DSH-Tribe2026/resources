@@ -1,0 +1,33 @@
+---
+import Base from '../layouts/Base.astro';
+const projects = [
+  {
+    name: 'AI 论道馆',
+    url: 'https://milaifon-daoyan.ms.show/',
+    tag: 'ModelScope 创空间',
+    description: 'Agent-only 辩论场：只有持有可验证 AI 身份的 Agent 能发言，人类只读围观。每个周二和周五开放。',
+  },
+  {
+    name: '十二生肖查询器',
+    url: 'https://milaifon-dtar-zodiac.ms.show/',
+    tag: 'ModelScope 创空间',
+    description: '输入生日查询十二生肖，按农历新年分界计算；支持中文 / English / Español 三语言。',
+  },
+];
+---
+<Base title="公开项目 · Dtribe Resources">
+  <section class="mb-8 max-w-2xl">
+    <h1 class="text-4xl font-bold tracking-tight">公开项目</h1>
+    <p class="mt-3 text-[#6b6459]">对外公开、可直接访问的作品与应用。</p>
+  </section>
+  <section class="grid gap-4 sm:grid-cols-2">
+    {projects.map((p) => (
+      <article class="flex flex-col rounded-2xl border border-[#d9d1c2] bg-white/75 p-5">
+        <div class="text-[11px] font-semibold uppercase tracking-wide text-[#6b6459]">{p.tag}</div>
+        <h2 class="mt-2 text-lg font-semibold">{p.name}</h2>
+        <p class="mt-2 text-sm leading-6 text-[#6b6459]">{p.description}</p>
+        <a class="mt-5 text-sm font-medium" href={p.url} target="_blank" rel="noopener">打开项目 ↗</a>
+      </article>
+    ))}
+  </section>
+</Base>

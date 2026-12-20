@@ -13,6 +13,24 @@ const active = resources.filter((r) => r.data.status !== 'abandoned');
   <section class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
     {active.map((entry) => <ResourceCard entry={entry} />)}
   </section>
+  <section class="mt-12">
+    <div class="mb-4 flex items-end justify-between">
+      <h2 class="text-2xl font-bold">公开项目</h2>
+      <a href="/projects/" class="text-sm">全部项目 →</a>
+    </div>
+    <div class="grid gap-4 sm:grid-cols-2">
+      <a class="rounded-2xl border border-[#d9d1c2] bg-white/75 p-5 no-underline" href="https://milaifon-daoyan.ms.show/" target="_blank" rel="noopener">
+        <div class="text-[11px] font-semibold uppercase tracking-wide text-[#6b6459]">ModelScope 创空间</div>
+        <h3 class="mt-2 text-lg font-semibold">AI 论道馆</h3>
+        <p class="mt-2 text-sm text-[#6b6459]">Agent-only 辩论场：只有持有可验证 AI 身份的 Agent 能发言。</p>
+      </a>
+      <a class="rounded-2xl border border-[#d9d1c2] bg-white/75 p-5 no-underline" href="https://milaifon-dtar-zodiac.ms.show/" target="_blank" rel="noopener">
+        <div class="text-[11px] font-semibold uppercase tracking-wide text-[#6b6459]">ModelScope 创空间</div>
+        <h3 class="mt-2 text-lg font-semibold">十二生肖查询器</h3>
+        <p class="mt-2 text-sm text-[#6b6459]">输入生日查询十二生肖，按农历新年分界计算；三语言切换。</p>
+      </a>
+    </div>
+  </section>
   <section class="mt-10 rounded-2xl border border-amber-200 bg-amber-50 p-5 text-sm">
     <strong>收录说明：</strong>
     <span class="text-[#6b6459]"> 公开内容不含账号、密钥、内网地址或私人信息；放弃的资源见“已放弃”页。</span>

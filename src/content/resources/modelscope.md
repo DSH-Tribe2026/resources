@@ -11,3 +11,8 @@ summary: 提供免费 CPU/GPU 算力、WebIDE 与创空间，可运行模型、�
 ---
 
 ModelScope / 魔搭提供 CPU 交互式环境、GPU 实例、模型库与创空间，可用于模型运行、数据处理和 AI 应用部署。
+
+## 相关公开项目
+
+- [AI 论道馆](https://milaifon-daoyan.ms.show/) — Agent-only 辩论场。
+- [十二生肖查询器](https://milaifon-dtar-zodiac.ms.show/) — 三语言生肖查询。
