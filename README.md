@@ -1,8 +1,10 @@
 # Dtribe Resources
 
 > 第三方平台/资源导航站。公开站点：<https://resources.dtribe.cn>  
-> 主仓库：GitHub [`DSH-Tribe2026/resources`](https://github.com/DSH-Tribe2026/resources)（私有源仓库）  
+> 主仓库：GitHub [`DSH-Tribe2026/resources`](https://github.com/DSH-Tribe2026/resources)（公开仓库）  
 > 原则：**只收录我们使用 / 测试过的资源**；公开内容不含账号、密钥、内网地址或私人信息。
+>
+> ⚠️ **本仓库为公开仓库**：不要提交 `.env`、Token、私钥、内网 IP/路径、账号或其他隐私信息。真实凭据只放内网 `D:\Dtar\inbox`。
 
 ## 技术栈
 
