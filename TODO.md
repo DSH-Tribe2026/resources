@@ -17,9 +17,9 @@
 
 - [x] 建立首批 10 个资源页（GitHub/CNB/WireGuard/Cloudflare/Tigris/ModelScope/Remotion/BulkPicTools/Nuwax/抖音CLI）；
 - [ ] 按分类补齐：仓库/WebIDE、大模型、工具与小模型、服务器/容器/数据库、组网、托管；
-- [ ] 单独建立“测试过但放弃”区（Nuwax、抖音 CLI）；
-- [ ] 每个条目补官网、参考文档、API、状态、last_verified；
-- [ ] 验证所有页面构建通过、无明显隐私信息。
+- [x] 单独建立“测试过但放弃”区（Nuwax、抖音 CLI）；
+- [x] 每个条目补官网、参考文档、API、状态、last_verified；
+- [x] 验证所有页面构建通过、无明显隐私信息（Cloudflare build 成功，站点已上线）。
 
 ## Step 3 · 技术树
 
@@ -31,7 +31,7 @@
 
 - [ ] 在 Cloudflare Pages 建项目并绑定 `resources.dtribe.cn`；
 - [x] 使用 Cloudflare Workers Builds（Worker `resources`）自动构建；已补 `wrangler.jsonc` 静态资源配置；
-- [ ] 跑通一次预览部署与生产部署（已补 `public/.assetsignore`，待 Pages 设置确认 output=`dist`）；
+- [x] 跑通生产部署（Cloudflare Workers Builds/`resources`，已在线）。
 - [ ] 确认公开站点可访问、源仓库权限正确。
 
 ## Step 5 · 更新流程
