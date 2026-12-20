@@ -1,0 +1,30 @@
+---
+const { entry } = Astro.props;
+const labels = {
+  'repo-webide': '仓库 & WebIDE',
+  llm: '大模型',
+  tools: '工具与小模型',
+  infra: '服务器 / 容器 / 数据库',
+  network: '组网',
+  hosting: '托管',
+};
+const statusLabels = {
+  using: '使用中',
+  trial: '测试中',
+  planned: '计划中',
+  abandoned: '已放弃',
+};
+---
+<article class="flex h-full flex-col rounded-2xl border border-[#d9d1c2] bg-white/75 p-5 transition hover:-translate-y-0.5 hover:border-[#8a5a2b] hover:shadow-md">
+  <div class="flex items-center justify-between gap-2 text-[11px] font-semibold uppercase tracking-wide text-[#6b6459]">
+    <span>{labels[entry.data.category]}</span>
+    <span class:list={["rounded-full px-2 py-0.5", entry.data.status === 'abandoned' ? 'bg-stone-200 text-stone-600' : 'bg-emerald-50 text-emerald-700']}>
+      {statusLabels[entry.data.status]}
+    </span>
+  </div>
+  <h2 class="mt-3 text-lg font-semibold">{entry.data.name}</h2>
+  <p class="mt-1 text-sm leading-6 text-[#6b6459]">{entry.data.summary}</p>
+  <div class="mt-auto pt-4 text-sm">
+    <a href={`/resources/${entry.id}/`} class="font-medium">查看详情 →</a>
+  </div>
+</article>

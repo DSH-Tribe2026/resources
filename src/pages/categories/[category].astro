@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import ResourceCard from '../../components/ResourceCard.astro';
+import { getCollection } from 'astro:content';
+const labels = {
+  'repo-webide': '仓库 & WebIDE', llm: '大模型', tools: '工具与小模型',
+  infra: '服务器 / 容器 / 数据库', network: '组网', hosting: '托管',
+};
+export async function getStaticPaths() {
+  const resources = await getCollection('resources');
+  return [...new Set(resources.map((r) => r.data.category))].map((category) => ({ params: { category } }));
+}
+const { category } = Astro.params;
+const resources = (await getCollection('resources')).filter((r) => r.data.category === category && r.data.status !== 'abandoned');
+---
+<Base title={`${labels[category]} · Dtribe Resources`}>
+  <a href="/" class="text-sm">← 返回资源列表</a>
+  <h1 class="mt-4 text-3xl font-bold">{labels[category]}</h1>
+  <section class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    {resources.map((entry) => <ResourceCard entry={entry} />)}
+  </section>
+</Base>

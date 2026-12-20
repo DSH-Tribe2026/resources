@@ -1,13 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
-const categories = [
-  { name: '仓库 & WebIDE', items: ['GitHub', 'CNB / cnb.cool'] },
-  { name: '大模型', items: ['DeepSeek', 'BigModel'] },
-  { name: '工具与小模型', items: ['Remotion', 'ACE Step', 'BulkPicTools'] },
-  { name: '服务器 / 容器 / 数据库', items: ['腾讯云', '阿里云', 'Tigris', 'ModelScope', '华为 AI Shell'] },
-  { name: '组网', items: ['WireGuard'] },
-  { name: '托管', items: ['Cloudflare'] },
-];
+import ResourceCard from '../components/ResourceCard.astro';
+import { getCollection } from 'astro:content';
+const resources = (await getCollection('resources')).sort((a, b) => a.data.name.localeCompare(b.data.name));
+const active = resources.filter((r) => r.data.status !== 'abandoned');
 ---
 <Base>
   <section class="mb-10 max-w-2xl">
@@ -15,17 +11,10 @@ const categories = [
     <p class="mt-3 text-[#6b6459]">只收录我们使用过、测试过的资源；每个条目保留官网、文档、能力与使用记录。</p>
   </section>
   <section class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-    {categories.map((cat) => (
-      <article class="rounded-2xl border border-[#d9d1c2] bg-white/70 p-5">
-        <h2 class="text-base font-semibold">{cat.name}</h2>
-        <ul class="mt-3 space-y-1 text-sm text-[#6b6459]">
-          {cat.items.map((item) => <li>{item}</li>)}
-        </ul>
-      </article>
-    ))}
+    {active.map((entry) => <ResourceCard entry={entry} />)}
   </section>
   <section class="mt-10 rounded-2xl border border-amber-200 bg-amber-50 p-5 text-sm">
-    <strong>首批资源页正在整理。</strong>
-    <span class="text-[#6b6459]"> 下一步补齐详情页与可验证链接。</span>
+    <strong>收录说明：</strong>
+    <span class="text-[#6b6459]"> 公开内容不含账号、密钥、内网地址或私人信息；放弃的资源见“已放弃”页。</span>
   </section>
 </Base>

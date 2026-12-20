@@ -124,6 +124,16 @@ Cloudflare 项目实际为 Worker `resources` + Workers Builds（不是旧 Pages
 
 不需要 GitHub Secrets；`.env.example` 只保留本地/站点配置变量，真实 `.env.resources` 放 `D:\Dtar\inbox`，不提交。
 
+## 首批内容
+
+首批已建立以下资源页（持续补充）：
+
+- 仓库/WebIDE：GitHub、CNB
+- 工具：Remotion、BulkPicTools
+- 服务器/托管：Tigris、ModelScope、Cloudflare
+- 组网：WireGuard
+- 已放弃：Nuwax、抖音 CLI
+
 ## 待办
 
 见 [`TODO.md`](TODO.md)：先建 Astro 工程与内容模型，再做样板资源、技术树、部署与更新流程。

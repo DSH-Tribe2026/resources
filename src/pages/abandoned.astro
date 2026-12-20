@@ -1,11 +1,13 @@
 ---
 import Base from '../layouts/Base.astro';
+import ResourceCard from '../components/ResourceCard.astro';
+import { getCollection } from 'astro:content';
+const abandoned = (await getCollection('resources')).filter((r) => r.data.status === 'abandoned');
 ---
 <Base title="已放弃 · Dtribe Resources">
   <h1 class="text-3xl font-bold">测试过但放弃</h1>
   <p class="mt-2 text-[#6b6459]">保留放弃理由、测试结果和调用过的 API，避免重复踩坑。</p>
-  <ul class="mt-6 list-disc space-y-2 pl-5 text-sm">
-    <li>Nuwax：待补详情。</li>
-    <li>抖音 CLI：待补详情。</li>
-  </ul>
+  <section class="mt-6 grid gap-4 sm:grid-cols-2">
+    {abandoned.map((entry) => <ResourceCard entry={entry} />)}
+  </section>
 </Base>

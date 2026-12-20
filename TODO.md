@@ -10,12 +10,12 @@
 - [x] 确定技术栈：Astro + Tailwind；
 - [x] 重建 README（定位/技术栈/内容模型/更新策略/技术树/CTA）；
 - [x] 初始化 Astro 工程与 Tailwind（基础页面/`.env.example`/部署 workflow 已建）；
-- [ ] 建立 `src/content/resources/` 内容集合与 frontmatter schema；
-- [ ] 添加基础布局、首页卡片、分类页、详情页、放弃区。
+- [x] 建立 `src/content/resources/` 内容集合与 frontmatter schema；
+- [x] 添加基础布局、首页卡片、分类页、详情页、放弃区。
 
 ## Step 2 · 首批内容
 
-- [ ] 先做 5–8 个样板资源页（GitHub、Cloudflare、WireGuard、Tigris、ModelScope、BulkPicTools 等）；
+- [x] 建立首批 10 个资源页（GitHub/CNB/WireGuard/Cloudflare/Tigris/ModelScope/Remotion/BulkPicTools/Nuwax/抖音CLI）；
 - [ ] 按分类补齐：仓库/WebIDE、大模型、工具与小模型、服务器/容器/数据库、组网、托管；
 - [ ] 单独建立“测试过但放弃”区（Nuwax、抖音 CLI）；
 - [ ] 每个条目补官网、参考文档、API、状态、last_verified；
